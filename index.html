@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Handoyo — AI &amp; System Engineer</title>
+<meta name="description" content="Portofolio Handoyo, mahasiswa Teknik Komputer Universitas Diponegoro. Computer vision (YOLO), sistem embedded, jaringan CCNA, dan riset deteksi lonjakan harga pangan.">
+<meta name="author" content="Handoyo">
+<meta name="theme-color" content="#E7E8E2">
+
+<!-- Open Graph: tampilan kartu saat link dibagikan di LinkedIn/WhatsApp -->
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Handoyo — AI &amp; System Engineer">
+<meta property="og:description" content="Riset masalahnya, rekayasa sistemnya, distribusikan value-nya.">
+<meta property="og:image" content="assets/og-cover.png">
+<meta property="og:locale" content="id_ID">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230E1216'/><text x='16' y='23' font-size='20' font-family='monospace' fill='%23B9F03A' text-anchor='middle'>H</text></svg>">
+</head>
+<body>
+
+<!-- ══ LOADER: dipakai saat first load & setiap perpindahan halaman ══ -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__box">
+    <span class="loader__tag" id="loaderTag">memuat</span>
+    <span class="loader__scan"></span>
+    <span class="c c--tl"></span><span class="c c--tr"></span>
+    <span class="c c--bl"></span><span class="c c--br"></span>
+  </div>
+</div>
+
+<a class="skip" href="#main">Lompat ke konten</a>
+
+<!-- ══ RAIL / NAVIGASI ══ -->
+<header class="rail">
+  <a class="rail__mark" href="#/beranda">
+    <span class="rail__glyph">H</span>
+    <span class="rail__name">Handoyo</span>
+  </a>
+
+  <nav class="rail__nav" aria-label="Navigasi utama">
+    <a href="#/beranda"     data-nav="beranda"><i>01</i> Beranda</a>
+    <a href="#/profil"      data-nav="profil"><i>02</i> Profil</a>
+    <a href="#/keahlian"    data-nav="keahlian"><i>03</i> Keahlian</a>
+    <a href="#/riset"       data-nav="riset"><i>04</i> Riset</a>
+    <a href="#/penghargaan" data-nav="penghargaan"><i>05</i> Penghargaan</a>
+    <a href="#/kontak"      data-nav="kontak"><i>06</i> Kontak</a>
+  </nav>
+
+  <div class="rail__foot">
+    <span class="dot" id="statusDot"></span>
+    <span id="statusText">Terbuka untuk kolaborasi</span>
+  </div>
+</header>
+
+<button class="burger" id="burger" aria-label="Buka menu" aria-expanded="false">
+  <span></span><span></span>
+</button>
+
+<!-- ══ KONTEN ══ -->
+<main id="main" class="stage">
+
+  <!-- 01 BERANDA -->
+  <section class="view" id="view-beranda" data-view="beranda">
+    <p class="eyebrow"><span class="blip"></span> Teknik Komputer · Universitas Diponegoro · Angkatan 2024</p>
+
+    <div class="hero">
+      <div class="detect">
+        <span class="detect__label">person · handoyo <b>0.98</b></span>
+        <h1 class="hero__title">Handoyo</h1>
+        <span class="c c--tl"></span><span class="c c--tr"></span>
+        <span class="c c--bl"></span><span class="c c--br"></span>
+      </div>
+
+      <p class="hero__role">AI &amp; System Engineer <span class="sep">/</span> Computer Vision <span class="sep">/</span> Infrastruktur Data</p>
+
+      <p class="hero__motto">“Riset masalahnya, rekayasa sistemnya, distribusikan value-nya.”</p>
+
+      <p class="hero__lede">
+        Saya membangun sistem yang menjembatani riset akademis dan perangkat lunak yang benar-benar dipakai —
+        dari model deteksi objek YOLO, logika perangkat keras di Verilog, sampai backend Supabase yang rapi.
+      </p>
+
+      <div class="cta">
+        <a class="btn btn--primary" href="#" id="heroWa">Ajak diskusi lewat WhatsApp</a>
+        <a class="btn" href="#/riset">Lihat riset terbaru</a>
+      </div>
+    </div>
+
+    <ul class="ticker" id="highlights"></ul>
+  </section>
+
+  <!-- 02 PROFIL -->
+  <section class="view" id="view-profil" data-view="profil">
+    <h2 class="vtitle"><i>02</i> Profil</h2>
+
+    <div class="cols">
+      <div class="prose" id="aboutText">
+        <p>Mahasiswa Teknik Komputer di Universitas Diponegoro dengan minat mendalam pada pengembangan sistem, computer vision, dan infrastruktur database.</p>
+        <p>Terbiasa memadukan pendekatan riset akademis dengan rekayasa perangkat lunak untuk menghasilkan solusi yang efisien dan berdampak nyata.</p>
+      </div>
+
+      <aside class="sidecard">
+        <h3>Cara saya bekerja</h3>
+        <ol class="steps">
+          <li><b>Riset masalahnya.</b> Baca literatur, ukur baseline, tentukan metrik keberhasilan sebelum menulis kode.</li>
+          <li><b>Rekayasa sistemnya.</b> Rancang arsitektur, jaga penamaan dan struktur tetap bisa dibaca orang lain.</li>
+          <li><b>Distribusikan value-nya.</b> Kirim ke pengguna, dokumentasikan, ukur ulang dampaknya.</li>
+        </ol>
+      </aside>
+    </div>
+
+    <h3 class="sub">Pendidikan</h3>
+    <div class="timeline" id="education"></div>
+  </section>
+
+  <!-- 03 KEAHLIAN -->
+  <section class="view" id="view-keahlian" data-view="keahlian">
+    <h2 class="vtitle"><i>03</i> Keahlian &amp; Tech Stack</h2>
+    <p class="vlede">Enam bidang yang saya pakai sehari-hari, bukan daftar keinginan.</p>
+    <div class="grid" id="skills"></div>
+  </section>
+
+  <!-- 04 RISET -->
+  <section class="view" id="view-riset" data-view="riset">
+    <h2 class="vtitle"><i>04</i> Riset &amp; Publikasi</h2>
+    <p class="vlede">Pertanyaan yang sedang saya kejar, lengkap dengan metode dan hasilnya.</p>
+    <div class="stack" id="research"></div>
+  </section>
+
+  <!-- 05 PENGHARGAAN -->
+  <section class="view" id="view-penghargaan" data-view="penghargaan">
+    <h2 class="vtitle"><i>05</i> Penghargaan &amp; Sertifikasi</h2>
+    <p class="vlede">Kompetisi, sertifikasi industri, dan kegiatan di luar kelas.</p>
+    <div class="grid grid--award" id="awards"></div>
+  </section>
+
+  <!-- 06 KONTAK -->
+  <section class="view" id="view-kontak" data-view="kontak">
+    <h2 class="vtitle"><i>06</i> Kontak</h2>
+    <p class="vlede">Balasan tercepat lewat WhatsApp. Untuk lamaran kerja sama formal, kirim email.</p>
+
+    <div class="cols cols--contact">
+      <div class="contactlist" id="contactList"></div>
+
+      <form class="form" id="msgForm" novalidate>
+        <h3>Kirim pesan</h3>
+        <p class="form__note">Pesan masuk ke dashboard saya. Isi kontak balik supaya bisa saya hubungi.</p>
+        <label>Nama<input name="name" required autocomplete="name" placeholder="Nama lengkap"></label>
+        <label>Email atau nomor WhatsApp<input name="contact" required placeholder="nama@email.com"></label>
+        <label>Pesan<textarea name="message" rows="4" required placeholder="Ceritakan proyek atau kebutuhan Anda"></textarea></label>
+        <button class="btn btn--primary" type="submit">Kirim pesan</button>
+        <p class="form__status" id="formStatus" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <span>© <span id="year"></span> Handoyo · Semarang, Jawa Tengah</span>
+  <a href="admin.html">Dashboard admin</a>
+</footer>
+
+<!-- ══ TOMBOL WHATSAPP ══ -->
+<a class="wa" id="waFab" href="#" target="_blank" rel="noopener" aria-label="Hubungi Handoyo lewat WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.06 2.88 1.21 3.08c.15.2 2.09 3.2 5.08 4.48.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.05 21.5h-.01a9.44 9.44 0 01-4.8-1.32l-.35-.2-3.57.94.95-3.48-.22-.36a9.42 9.42 0 01-1.44-5.03c0-5.2 4.24-9.44 9.45-9.44 2.52 0 4.89.99 6.67 2.77a9.38 9.38 0 012.76 6.68c0 5.2-4.24 9.44-9.44 9.44zM20.13 3.84A11.32 11.32 0 0012.05.5C5.8.5.72 5.58.72 11.83c0 2.08.55 4.11 1.58 5.9L.62 23.5l5.9-1.55a11.3 11.3 0 005.42 1.38h.01c6.25 0 11.33-5.08 11.33-11.33 0-3.03-1.18-5.87-3.15-8.16z"/></svg>
+  <span class="wa__text">WhatsApp</span>
+</a>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
