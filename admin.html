@@ -43,6 +43,31 @@
   .msg{ font-family:var(--mono); font-size:12px; margin-top:12px; min-height:1em; }
   .msg.ok{ color:var(--accent); } .msg.err{ color:#B4242B; }
   .hide{ display:none !important; }
+
+  /* Unggah gambar */
+  .drop{
+    margin-top:7px; padding:18px; text-align:center; cursor:pointer;
+    border:1px dashed var(--line); background:var(--paper);
+    font-family:var(--body); font-size:14px; color:var(--muted); text-transform:none; letter-spacing:0;
+    transition:border-color .18s, background-color .18s;
+  }
+  .drop:hover, .drop.is-over{ border-color:var(--accent); background:var(--paper-2); color:var(--ink-2); }
+  .drop input{ display:none; }
+  .thumb{
+    margin-top:10px; display:flex; align-items:center; gap:12px;
+    padding:10px; border:1px solid var(--line); background:var(--paper);
+  }
+  .thumb img{ width:78px; height:58px; object-fit:cover; border:1px solid var(--line); flex:none; }
+  .thumb code{
+    font-family:var(--mono); font-size:11px; color:var(--muted);
+    overflow:hidden; text-overflow:ellipsis; white-space:nowrap; flex:1; text-transform:none; letter-spacing:0;
+  }
+  .bar{ height:3px; background:var(--line); margin-top:8px; overflow:hidden; }
+  .bar i{ display:block; height:100%; width:0; background:var(--accent); transition:width .25s var(--ease); }
+  .check{ display:flex; align-items:center; gap:9px; margin-bottom:14px; font-family:var(--mono); font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); cursor:pointer; }
+  .check input{ width:17px; height:17px; accent-color:var(--accent); }
+  .rowthumb{ width:46px; height:34px; object-fit:cover; border:1px solid var(--line); flex:none; }
+  .row__main{ display:flex; gap:12px; align-items:center; }
 </style>
 </head>
 <body>

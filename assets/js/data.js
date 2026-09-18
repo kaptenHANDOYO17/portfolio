@@ -1,9 +1,9 @@
 /* ============================================================
    Lapisan data.
    Halaman publik TIDAK memuat SDK Supabase (±40 KB) — cukup
-   fetch ke REST endpoint. Ringan, dan tetap kena RLS.
-   Kalau Supabase belum diisi / gagal, dipakai DATA bawaan
-   supaya situs tidak pernah tampil kosong.
+   fetch ke REST endpoint. Ringan, dan tetap tunduk pada RLS.
+   Kalau Supabase belum diisi atau gagal dihubungi, dipakai
+   DATA bawaan di bawah supaya situs tidak pernah tampil kosong.
    ============================================================ */
 
 window.FALLBACK = {
@@ -37,12 +37,44 @@ window.FALLBACK = {
       items: ["Bahasa Indonesia", "English", "Jawa"] }
   ],
 
+  projects: [
+    { title: "Portofolio Interaktif",
+      summary: "Situs portofolio dengan panel admin: konten, galeri foto, karya, dan publikasi bisa diperbarui langsung dari dasbor tanpa menyentuh kode. Dibangun tanpa framework supaya tetap ringan dibuka dari HP.",
+      role: "Perancang & pengembang", year: "2026",
+      stack: ["HTML", "CSS", "JavaScript", "Supabase", "PostgreSQL"],
+      url: "", repo_url: "", image_url: "assets/contoh/karya-1.jpg", featured: true },
+
+    { title: "Sistem Deteksi Objek Berbasis YOLO",
+      summary: "Pipeline deteksi dan pelacakan objek: pelabelan dataset, pelatihan model, evaluasi presisi, sampai inferensi pada video. Ini contoh isi — ganti dengan proyekmu yang sebenarnya lewat dashboard.",
+      role: "Pengembang", year: "2025",
+      stack: ["Python", "YOLO", "OpenCV"],
+      url: "", repo_url: "", image_url: "assets/contoh/karya-2.jpg", featured: false }
+  ],
+
   research: [
-    { type: "Publikasi · sedang berjalan",
+    { type: "Publikasi",
+      status: "Sedang berjalan",
       title: "Food Price Spike Detection in Indonesia",
       subtitle: "A Comparative Study of Deep Learning Architectures and Spatiotemporal Price Propagation Analysis",
       body: "Membandingkan beberapa arsitektur deep learning untuk mendeteksi lonjakan harga pangan, sekaligus memetakan bagaimana lonjakan itu merambat antarwilayah dari waktu ke waktu. Tujuannya sederhana: memberi sinyal lebih awal sebelum harga terlanjur melonjak di tingkat konsumen.",
-      url: "" }
+      authors: "Handoyo", venue: "Naskah dalam penyusunan", year: "2026",
+      keywords: ["Deep learning", "Deret waktu", "Ketahanan pangan", "Analisis spasiotemporal"],
+      url: "", pdf_url: "", doi: "", image_url: "" }
+  ],
+
+  gallery: [
+    { title: "Presentasi riset", caption: "Memaparkan hasil awal analisis harga pangan", category: "Kegiatan",
+      image_url: "assets/contoh/galeri-1.jpg", taken_on: "2025" },
+    { title: "Cisco CCNA", caption: "Switching, Routing & Wireless Essentials", category: "Sertifikat",
+      image_url: "assets/contoh/galeri-2.jpg", taken_on: "2025" },
+    { title: "Kerja tim lab", caption: "Sesi kerja bersama tim lintas disiplin", category: "Kegiatan",
+      image_url: "assets/contoh/galeri-3.jpg", taken_on: "2025" },
+    { title: "Jambore Konselor Sebaya", caption: "Harapan 2 tingkat kabupaten", category: "Organisasi",
+      image_url: "assets/contoh/galeri-4.jpg", taken_on: "2023" },
+    { title: "Uji deteksi YOLO", caption: "Evaluasi model pada rekaman lapangan", category: "Proyek",
+      image_url: "assets/contoh/galeri-5.jpg", taken_on: "2025" },
+    { title: "Finalis Nasional", caption: "Sociology Essay Competition, Universitas Mataram", category: "Kompetisi",
+      image_url: "assets/contoh/galeri-6.jpg", taken_on: "2025" }
   ],
 
   awards: [
